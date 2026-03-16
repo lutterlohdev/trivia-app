@@ -12,7 +12,7 @@
     "@babel/preset-env": "^7.23.8",
     "@rollup/plugin-commonjs": "^14.0.0",
     "@rollup/plugin-node-resolve": "^15.2.3",
-    "babel-jest": "^29.7.0",
+    "babel-jest": "^30.3.0",
     "eslint": "^7.11.0",
     "eslint-plugin-import": "^2.27.5",
     "eslint-plugin-jest": "^27.6.3",
